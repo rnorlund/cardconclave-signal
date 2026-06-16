@@ -1,0 +1,15 @@
+Copyright (c) 2026 Roger Newman-Norlund / Cameraderie Cards. All rights reserved.
+
+This repository contains marketing materials, screenshots, and a small SAMPLE dataset
+for Card Conclave (https://cardconclave.com).
+
+The Card Conclave model, signal methodology, weights, thresholds, fusion logic, and the
+full dataset are PROPRIETARY and are NOT included in or licensed by this repository.
+
+The sample watchlist (sample/top25_watchlist.csv) is provided for personal, non-commercial
+evaluation only and may not be redistributed or resold.
+
+Magic: The Gathering card data and images are © Wizards of the Coast and are sourced via
+Scryfall; price data is sourced via TCGplayer / tcgcsv. All trademarks belong to their
+respective owners. Card Conclave is unofficial Fan Content / research tooling and is not
+affiliated with or endorsed by Wizards of the Coast.
